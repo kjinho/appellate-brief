@@ -17,3 +17,4 @@ create a table of authorities.
 - [ ] Allow for separate tables of contents for the main document and an included addendum.
 - [ ] Format for tables of contents.
 - [ ] Format for section/subsection/subsubsection/subsubsubsection headings.
+- [ ] Instructions for use.
